@@ -1,4 +1,23 @@
+# Python virtual environments
 venv/
+venv311/
+backend/venv/
+backend/venv311/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node.js
 node_modules/
+dist/
+
+# Environment variables
 .env
+
+# Database
 notes_db/
+chroma_db/
+
+# Other files
+tasks.txt
